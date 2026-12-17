@@ -1,6 +1,6 @@
 ## Hi there, I'm Giovanni 👋
 
-💼 I'm a **Fractional CPO & CTO** based in Milan, Italy. I help startups and companies turn an idea into a product that works in production.
+💼 I'm a **Product Engineer and Fractional CTO** based in Milan, Italy. I help startups and companies turn an idea into a product that works in production.
 
 💻 I've been building software since 1999: enterprise Java backend developer first, then Product Owner, now a product and technology leader who still writes code.
 
