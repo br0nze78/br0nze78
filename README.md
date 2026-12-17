@@ -16,7 +16,6 @@
 ### What's going on
 
 - 🤖 Building **[butega](https://github.com/br0nze78/butega)**, my own team of AI agents for fractional CPO/CTO work. The first agent, *Ambrogio*, handles business development.
-- 🕊️ Working on **[nexus](https://github.com/br0nze78/nexus)**, a platform for managing funeral services.
 - 🎧 Just shipped an MVP for telephone listening centres as fractional CTO: FastAPI + Next.js, AI call summaries, 1,000+ automated tests.
 - 🌍 Preparing a home-services app for the Estonian and Baltic market.
 - 🦫 Learning **Go** and **Rust** in 2027.
