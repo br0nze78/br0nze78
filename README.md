@@ -4,7 +4,7 @@
 
 💻 I've been building software since 1999: enterprise Java backend developer first, then Product Owner, now a product and technology leader who still writes code.
 
-🚀 Founder of **Skillify.ai** (2021). I launched *Coach & Share* at Docebo and *Crystal*, the AI data assistant, at iGenius.
+🚀 Founder of **Skillify.ai**, former product leader at TUI Musement, iGenius and Docebo. The full story is in [Experience](#experience) below.
 
 ⚽ When I'm not building products, I'm the Sporting Director of the Real Crescenzago Academy.
 
