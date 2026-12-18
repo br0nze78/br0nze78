@@ -11,7 +11,7 @@
 📫 How to reach me:
 
 <a href="https://www.giovannimartone.me"><img src="https://img.shields.io/badge/Website-7B5CD6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://www.linkedin.com/in/LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/giovanni-martone/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 ### What's going on
 
@@ -20,6 +20,36 @@
 - 🌍 Preparing a home-services app for the Estonian and Baltic market.
 - 🦫 Learning **Go** and **Rust** in 2027.
 - 👯 Open to fractional CPO/CTO engagements and MVP builds.
+
+### Experience
+
+**Fractional CTO** · TheraCompass · *Jul 2026 - present*
+- Designed and built an MVP for telephone listening centres in 5 months: FastAPI + Next.js, AI-generated call summaries, 1,000+ automated tests, security review and load testing before the pilot.
+
+**Fractional CPO & CTO** · Freelance · *Feb 2024 - present*
+- Product and technology leadership for startups and scale-ups: product strategy, architecture, MVPs from idea to production.
+
+**Senior Product Manager** · TUI Musement · *Feb 2020 - Jan 2024*
+- Automated order management, now covering 85% of all issued orders, for both customer agents and customers.
+
+**Founder** · Skillify.ai · *May 2020 - Dec 2022*
+- AI startup. Y Combinator Startup School, Nov 2021 - Feb 2022.
+
+**Chief Product Owner** · iGenius · *Nov 2018 - Feb 2020*
+- Led *Crystal*, a B2B enterprise AI assistant, from zero to one: product vision, roadmap and user personas, prioritisation with enterprise customers.
+- Led 3 cross-functional teams (developers, QA, design, machine learning and data science) and coached the company in agile adoption.
+- Joined as Senior Product Owner (Nov 2018), promoted to Chief Product Owner (May 2019).
+
+**Product Owner** · Docebo · *May 2015 - Nov 2018*
+- Built *Coach & Share* from scratch, launched in 80+ countries.
+- Led two development teams based in Bulgaria, running the full agile delivery cycle.
+
+**Senior Software Engineer / Software Architect** · Intesi Group · *Jun 2009 - Apr 2015*
+- Led the development team, defined requirements, architecture and development plans, coordinated validation and delivery.
+
+**1999 - 2009 · From Java developer to architect**
+- Java Programmer (Zeropiu), Senior Java Engineer (Gruppo Techne), Technical Project Manager (Kedrios), Agile Project Manager and Agile Coach (Simbologica, Wellnet, Modiano & Associati), Technical Architect (I4C Analytics, for Eni).
+- Web projects for telco, media and finance, and the transition of teams from waterfall to Scrum.
 
 ### Contributions
 
